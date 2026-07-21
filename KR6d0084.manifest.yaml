@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0084_000.yaml, hash: 'sha256:4b6f2b7a642c8c3d2253359fdd62a65e8025b102340b9778cffe352d6aed5a41'}
+  - {seq: 0, filename: KR6d0084_000.yaml, hash: 'sha256:98ff22179437e0be9e6e5e46398ce917eb48b392a1a5f9184415d89ca7f9d264'}
   - {seq: 1, filename: KR6d0084_001.yaml, hash: 'sha256:6f3a68fc63b2c6df706d9344ab97e77ef27970464d973a778a63f095206749d3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0084_000.markers.yaml, hash: 'sha256:5f5a55f6f5ebbdb9eff8f0c79418e8dc5c05b31dba5a7b6083f254b6e9812e4b'}
+  - {seq: 0, role: markers, filename: assets/KR6d0084_000.markers.yaml, hash: 'sha256:e27fc77417bf8916f3a3c403fcb8f1ad4e2bee615c825a1bdbea392c75636a1f'}
   - {seq: 1, role: markers, filename: assets/KR6d0084_001.markers.yaml, hash: 'sha256:e5f5aaf71da4359c52dc2c8f363934fee5f7c7b9b6f3c467f275599a583573eb'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6d0084_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 618-A 大成科序
@@ -417,7 +417,7 @@ table_of_contents:
   label: 勸發品
   type: mulu
   level: 1
-hash: sha256:32d45ebcfda430bc2e24c40b8cbc4083832ce24eb478e29544332a2db5e56856
+hash: sha256:af976f9190a238867ed48bd1a38f34699fbadba06b96658196d075305a2d94bb
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

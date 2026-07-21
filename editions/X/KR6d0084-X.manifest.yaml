@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0084_000-X.yaml, hash: 'sha256:af6fc88091a4673ec179504a96571f7b4d0411b9da139fc80c07b1645c6788e2'}
+  - {seq: 0, filename: KR6d0084_000-X.yaml, hash: 'sha256:17b4a99577f068ad1dab84a30ac52431827c78b55185bc8b371d044289180e7f'}
   - {seq: 1, filename: KR6d0084_001-X.yaml, hash: 'sha256:139eb8e31941677458e3411729b7189d7279a37dfa82cc3360231a9fb991da51'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0084_000-X.markers.yaml, hash: 'sha256:db9c740a5797bac4537c199cbde2743498868e13d730ee56cc9bedfdf117b677'}
+  - {seq: 0, role: markers, filename: assets/KR6d0084_000-X.markers.yaml, hash: 'sha256:6728b35b3d1261f663f15cc4a47761105a50c1039a290641e662b8141a45d7df'}
   - {seq: 1, role: markers, filename: assets/KR6d0084_001-X.markers.yaml, hash: 'sha256:8e4588dee79b7873741c2a297f512151ef7c58ac6ed8292ea62c431611d768f7'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6d0084_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 618-A 大成科序
@@ -415,4 +415,4 @@ table_of_contents:
   label: 勸發品
   type: mulu
   level: 1
-hash: sha256:fca9a771df3caa47b73c2cd75cdfcb2aee5bb93f822cb2eb46d551bbf13e7732
+hash: sha256:8842b2616969bb87aa2e08ccde29ba0d8873ac39305b6fed7b3e565ba82c3c0f
